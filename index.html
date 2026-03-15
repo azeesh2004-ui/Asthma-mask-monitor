@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Asthma Mask Monitor</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<h1>Asthma Mask Monitor</h1>
+
+<button onclick="connect()">Connect Device</button>
+
+<h2>Live Monitoring</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>SpO2</h3>
+<h2 id="spo2">--</h2>
+</div>
+
+<div class="card">
+<h3>Air</h3>
+<h2 id="air">--</h2>
+</div>
+
+<div class="card">
+<h3>Breathing</h3>
+<h2 id="wheeze">NORMAL</h2>
+</div>
+
+</div>
+
+<h2>Respiratory Summary</h2>
+
+<div class="container">
+
+<div class="card">
+<p>Wheeze Episodes</p>
+<h2 id="wcount">0</h2>
+</div>
+
+<div class="card">
+<p>Low SpO2 Events</p>
+<h2 id="lowcount">0</h2>
+</div>
+
+<div class="card">
+<p>Poor Air Exposure</p>
+<h2 id="aircount">0</h2>
+</div>
+
+<div class="card">
+<p>Risk Score</p>
+<h2 id="risk">0</h2>
+</div>
+
+</div>
+
+<h2>Respiratory Events</h2>
+
+<table id="log">
+
+<tr>
+<th>Time</th>
+<th>Event</th>
+</tr>
+
+</table>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
